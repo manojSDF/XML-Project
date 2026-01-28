@@ -1,0 +1,22 @@
+{
+	"book":{
+		"category": "cooking"
+		"title":{
+			"'lang":"en",
+			"value":"every Italian"
+		},
+		"author": ["Giada De Laurentiis","Laurentiis"],
+		"Year": 2005,
+		"Price":30.00
+	},
+	
+	"book":{
+		"category": "cooking"
+		"title":{
+			"'lang":"en",
+			"value":"every Italian"
+		},
+		"author": ["Giada De Laurentiis","Laurentiis"],
+		"Year": 2005,
+		"Price":30.00   
+}
